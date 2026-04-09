@@ -1,0 +1,14 @@
+[
+    {
+        "package": "plotjs",
+        "url": "https://github.com/arkraieski/plotjs"
+    },
+    {
+        "package": "lightweightchartR",
+        "url": "https://github.com/arkraieski/lightweightchartR"
+    },
+    {
+        "package": "llamacppR",
+        "url": "https://github.com/arkraieski/llamacppR"
+    },
+]
